@@ -12,3 +12,5 @@ theme = 'ritzy'
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+  [markup.highlight]
+    noClasses = false   # colours come from static/css/syntax.css (github-dark)

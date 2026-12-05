@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Llama.cpp on Just A Typical Computer Nerd</title>
+    <link>https://rushidarunte.com/tags/llama.cpp/</link>
+    <description>Recent content in Llama.cpp on Just A Typical Computer Nerd</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <atom:link href="https://rushidarunte.com/tags/llama.cpp/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>llama.cpp Multi-GPU: Run One LLM on NVIDIA &#43; AMD GPUs</title>
+      <link>https://rushidarunte.com/posts/llama-cpp-nvidia-amd-multi-gpu/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0530</pubDate>
+      <guid>https://rushidarunte.com/posts/llama-cpp-nvidia-amd-multi-gpu/</guid>
+      <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;I was already running Qwen4-35B-A3B (Q4_K_M) on an RTX 5060 Ti with 16 GB. It fits: llama.cpp keeps part of the model&amp;rsquo;s experts in system RAM. I also had an RX 6600 (8 GB) lying around, so I wanted to see whether adding it, for 24 GB of VRAM in total, would buy me a bigger context window.&lt;/p&gt;&#xA;&lt;p&gt;Most multi-GPU guides assume two matching NVIDIA cards. This one doesn&amp;rsquo;t: one card is NVIDIA, the other is AMD, they use different drivers and different compute APIs, and llama.cpp still runs a single model across both of them, in a single process, inside a single Docker container.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
