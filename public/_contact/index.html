@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-us">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,7 +9,7 @@
     <meta property="og:title" content="_Contact | Just A Typical Computer Nerd" />
     <meta property="og:description" content="DevOps Engineer | Homelab Enthusiast | ConfigCloud Creator" />
     <meta property="og:type" content="article" />
-    <meta property="og:url" content="http://localhost:1313/_contact/" />
+    <meta property="og:url" content="https://rushidarunte.com/_contact/" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="_Contact | Just A Typical Computer Nerd" />
     <meta name="twitter:description" content="DevOps Engineer | Homelab Enthusiast | ConfigCloud Creator" />
@@ -318,6 +318,285 @@
     color: #8b949e;
   }
 
+   
+  .code-block {
+    margin: 20px 0 28px 0;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    background-color: #161b22;
+    overflow: hidden;
+  }
+
+  .code-block-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 8px 4px 14px;
+    background-color: #0f141b;
+    border-bottom: 1px solid #30363d;
+    font-size: 12px;
+    color: #8b949e;
+    line-height: 1.6;
+  }
+
+  .code-block-lang {
+    text-transform: lowercase;
+    letter-spacing: 0.02em;
+  }
+
+  .code-copy {
+    font-family: inherit;
+    font-size: 12px;
+    color: #8b949e;
+    background: transparent;
+    border: 1px solid #30363d;
+    border-radius: 4px;
+    padding: 2px 10px;
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+  }
+
+  .code-copy:hover {
+    color: #c9d1d9;
+    border-color: #8b949e;
+    background-color: #161b22;
+  }
+
+  .code-copy.copied {
+    color: #3fb950;
+    border-color: #3fb950;
+  }
+
+  .code-block pre,
+  .code-block .highlight pre {
+    margin: 0;
+    border-radius: 0;
+    background-color: #161b22 !important;
+    padding: 14px 16px;
+    line-height: 1.5;
+  }
+
+  .code-block .highlight {
+    margin: 0;
+  }
+
+   
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .post-content h2,
+  .post-content h3 {
+    scroll-margin-top: 20px;
+  }
+
+  .post-content .callout {
+    margin: 24px 0 30px 0;
+    padding: 12px 16px;
+    border-left: 4px solid #30363d;
+    border-radius: 4px;
+    background-color: #161b22;
+  }
+
+  .post-content .callout p {
+    margin: 0;
+  }
+
+  .post-content .callout p + p {
+    margin-top: 6px;
+  }
+
+  .post-content .callout-title {
+    font-weight: 600;
+  }
+
+  .post-content .callout-red {
+    border-left-color: #f85149;
+    background-color: rgba(248, 81, 73, 0.1);
+  }
+
+  .post-content .callout-red .callout-title {
+    color: #f85149;
+  }
+
+  .post-content .callout a {
+    color: #58a6ff;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .post-content .callout code {
+    background-color: rgba(110, 118, 129, 0.25);
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-size: 0.9em;
+  }
+
+   
+  .post-content .chart-figure {
+    --slot-1: #338ced;
+    --slot-2: #e76624;
+    --slot-3: #9887ef;
+    --slot-4: #d28e05;
+    margin: 24px 0 30px 0;
+    padding: 14px 16px 10px 16px;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    background-color: #0d1117;
+  }
+
+  .post-content .chart-figure .chart-title {
+    font-weight: 600;
+    color: #c9d1d9;
+    margin-bottom: 4px;
+  }
+
+  .post-content .chart-figure .chart-note {
+    display: block;
+    font-size: 12px;
+    color: #8b949e;
+    font-style: normal;
+    margin-top: 6px;
+  }
+
+  .post-content .chart-panels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+  }
+
+  .post-content .bar-chart {
+    position: relative;
+    flex: 1 1 300px;
+    min-width: 0;
+  }
+
+  .post-content .bar-chart svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .post-content .chart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-top: 10px;
+    font-size: 13px;
+  }
+
+  .post-content .chart-panel-title { color: #c9d1d9; }
+  .post-content .chart-better { color: #6e7681; font-size: 12px; }
+
+  .post-content .chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #8b949e;
+  }
+
+  .post-content .chart-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .post-content .chart-swatch {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+  }
+
+  .post-content .chart-swatch.slot-1 { background: var(--slot-1); }
+  .post-content .chart-swatch.slot-2 { background: var(--slot-2); }
+  .post-content .chart-bar.slot-1 { fill: var(--slot-1); }
+  .post-content .chart-bar.slot-2 { fill: var(--slot-2); }
+  .post-content .chart-swatch.slot-3 { background: var(--slot-3); }
+  .post-content .chart-swatch.slot-4 { background: var(--slot-4); }
+  .post-content .chart-bar.slot-3 { fill: var(--slot-3); }
+  .post-content .chart-bar.slot-4 { fill: var(--slot-4); }
+  .post-content .chart-track { fill: rgba(139, 148, 158, 0.06); stroke: #484f58; stroke-width: 1; stroke-dasharray: 3 3; }
+  .post-content .chart-legend-note { color: #6e7681; }
+
+  .post-content .chart-grid { stroke: #21262d; stroke-width: 1; }
+  .post-content .chart-baseline { stroke: #484f58; stroke-width: 1; }
+  .post-content .chart-axis { fill: #8b949e; font-size: 11px; font-family: inherit; }
+  .post-content .chart-cat { fill: #c9d1d9; font-size: 12px; }
+  .post-content .chart-value { fill: #c9d1d9; font-size: 11px; font-family: inherit; }
+  .post-content .chart-hit { fill: transparent; cursor: default; }
+  .post-content .chart-hit:hover { fill: rgba(139, 148, 158, 0.08); }
+
+  .post-content .chart-tooltip {
+    display: none;
+    position: absolute;
+    pointer-events: none;
+    white-space: nowrap;
+    padding: 4px 8px;
+    font-size: 12px;
+    color: #c9d1d9;
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 4px;
+    z-index: 2;
+  }
+
+  .post-content .chart-tooltip .chart-swatch { margin-right: 6px; }
+
+  .post-content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    border-spacing: 0;
+    margin: 20px 0 30px 0;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .post-content th,
+  .post-content td {
+    border: 1px solid #30363d;
+    padding: 6px 13px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .post-content th {
+    background-color: #161b22;
+    font-weight: 600;
+    color: #c9d1d9;
+  }
+
+  .post-content tbody tr:nth-child(even) {
+    background-color: #0f141b;
+  }
+
+  .post-content tbody tr:hover {
+    background-color: #161b22;
+  }
+
+  .post-content th[style*="right"],
+  .post-content td[style*="right"] {
+    text-align: right;
+  }
+
+  .post-content td code,
+  .post-content th code {
+    background-color: #161b22;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-size: 0.9em;
+  }
+
+  .post-content td code {
+    white-space: nowrap;
+  }
+
   .post-content details {
     margin-bottom: 30px;
   }
@@ -451,6 +730,67 @@
 
   <a href="/" class="back-link">← Back to home</a>
 </div>
+
+<link rel="stylesheet" href="/css/syntax.css">
+
+<script>
+  
+  document.querySelectorAll('.post-content pre').forEach(function (pre) {
+    var block = pre.closest('.highlight') || pre;
+    if (block.parentElement.classList.contains('code-block')) return;
+
+    var code = pre.querySelector('code');
+    var lang = (code && code.dataset.lang) || '';
+
+    var frame = document.createElement('div');
+    frame.className = 'code-block';
+    var header = document.createElement('div');
+    header.className = 'code-block-header';
+    var label = document.createElement('span');
+    label.className = 'code-block-lang';
+    label.textContent = lang || 'text';
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'code-copy';
+    button.textContent = 'Copy';
+    button.setAttribute('aria-label', 'Copy code to clipboard');
+
+    button.addEventListener('click', function () {
+      var text = (code || pre).textContent.replace(/\n$/, '');
+      var done = function (msg, ok) {
+        button.textContent = msg;
+        button.classList.toggle('copied', ok);
+        setTimeout(function () {
+          button.textContent = 'Copy';
+          button.classList.remove('copied');
+        }, 2000);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(
+          function () { done('Copied!', true); },
+          function () { done('Failed', false); }
+        );
+      } else {
+        
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done('Copied!', true); }
+        catch (e) { done('Failed', false); }
+        document.body.removeChild(ta);
+      }
+    });
+
+    header.appendChild(label);
+    header.appendChild(button);
+    block.parentNode.insertBefore(frame, block);
+    frame.appendChild(header);
+    frame.appendChild(block);
+  });
+</script>
 
     </div>
     
