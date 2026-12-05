@@ -1,7 +1,7 @@
 ---
 title: "llama.cpp Multi-GPU: Run One LLM on NVIDIA + AMD GPUs"
 date: 2026-12-05T00:00:00+05:30
-draft: true
+draft: false
 featured: true
 description: "How to build llama.cpp with CUDA and Vulkan to split one LLM across NVIDIA and AMD GPUs in Docker, with Qwen4-35B-A3B benchmarks on an RTX 5060 Ti + RX 6600."
 tags: ["llama.cpp", "multi-gpu", "nvidia", "amd", "cuda", "vulkan", "docker", "qwen", "llm", "homelab"]
