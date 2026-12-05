@@ -7,6 +7,9 @@ description: "How to build llama.cpp with CUDA and Vulkan to split one LLM acros
 tags: ["llama.cpp", "multi-gpu", "nvidia", "amd", "cuda", "vulkan", "docker", "qwen", "llm", "homelab"]
 ---
 
+<img src="/images/llama-dual-gpu-rig.jpg" alt="RTX 5060 Ti and RX 6600 installed together in one machine" style="width: min(100%, 480px);">
+<em>The RTX 5060 Ti (top) and the RX 6600 (bottom), sharing one machine.</em>
+
 ## Introduction
 
 I was already running Qwen4-35B-A3B (Q4_K_M) on an RTX 5060 Ti with 16 GB. It fits: llama.cpp keeps part of the model's experts in system RAM. I also had an RX 6600 (8 GB) lying around, so I wanted to see whether adding it, for 24 GB of VRAM in total, would buy me a bigger context window.
