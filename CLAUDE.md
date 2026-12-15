@@ -17,7 +17,7 @@ Deployment is Vercel: `vercel.json` runs `build.sh`, which downloads Hugo/Go/Dar
 
 ## Architecture
 
-- **Theme is vendored, not a submodule.** `.gitmodules` still lists `themes/ritzy`, but its files are committed directly and have been edited (e.g. the GitHub-dark palette `#0d1117`/`#c9d1d9` and Consolas font live in `themes/ritzy/layouts/_default/baseof.html`). Edit theme files in place; don't run `git submodule update` expecting to pull upstream.
+- **Theme is vendored, not a submodule.** `.gitmodules` still lists `themes/ritzy`, but its files are committed directly and have been edited (e.g. the black `#000` background, `#a0a0a0` paragraph/list text, `#c9d1d9` headings, and Consolas font live in `themes/ritzy/layouts/_default/baseof.html`). Edit theme files in place; don't run `git submodule update` expecting to pull upstream.
 - **Overrides in `layouts/`** take precedence over the theme:
   - `layouts/index.html` – homepage. Renders `content/_about.md` content, then "Now" and "Simba" preview cards (via `partials/page-preview.html`), then up to 4 posts from `posts` with `featured: true` (sorted by date desc; `originalYear` param overrides the displayed year), then `content/_contact.md`.
   - `layouts/_default/single.html` – used for posts and standalone pages. It renders `.RawContent` through `markdownify` (not `.Content`), and splits on a literal `<!--gallery-->` marker: text before it, then an image wall built from the front-matter `images:` list, then text after it. See `content/simba.md`. It also holds the post styles (tables, code blocks, callouts, charts) and a script that wraps every `<pre>` in a frame with a language label and copy button.
@@ -35,4 +35,5 @@ Raw HTML components available in posts (styled in `single.html`). A raw HTML blo
 
 - **Callout:** `<div class="callout callout-red"><p class="callout-title">Note</p><p>…</p></div>`
 - **Bar chart:** `<figure class="chart-figure">` containing `<div class="chart-panels">` with one or more `<div class="bar-chart" data-chart='{…json…}'>` panels. Drawn by `static/js/bar-chart.js` (options documented at the top of that file), which is only loaded when the post contains `bar-chart`. Series colours are fixed slots 1–4 (`--slot-1`…`--slot-4` in `single.html`), validated for colour-blind safety on the `#0d1117` background; keep a series on the same slot across charts.
+- **Side-by-side images:** `<div class="image-pair">` containing two `<figure><img …><figcaption>…</figcaption></figure>`; crops both to 3:4 and stacks below 560px.
 - **Section anchors:** `## Heading {#my-id}` gives a stable id for in-page links.

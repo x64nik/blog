@@ -6,6 +6,40 @@ featured: true
 description: "A detailed overview of my homelab setup including hardware, services, and future plans."
 ---
 
+## Update: February 2026 {#update-feb-2026}
+
+I made two big changes to the homelab: a new NAS and a dedicated AI server, which finally checks off the GPU plan from [Future Plans](#future-plans).
+
+<div class="image-pair">
+<figure><img src="/images/homelab-nas-2026.png" alt="Inside the new NAS build"><figcaption>The NAS: Proxmox host, with OPNsense and the NAS in VMs.</figcaption></figure>
+<figure><img src="/images/homelab-ai-server-2026.png" alt="The AI server with an RTX 5060 Ti and an RX 6600"><figcaption>The AI server: RTX 5060 Ti on top, RX 6600 below.</figcaption></figure>
+</div>
+
+### NAS
+
+The NAS runs Proxmox as the host, with the OPNsense firewall and the NAS itself each running in their own VM.
+
+### Dedicated AI server
+
+I built a local LLM workstation around an RTX 5060 Ti (16 GB VRAM). It runs Proxmox, which lets me spin up multiple VMs and pass the GPU straight through, so I can rebuild and test environments without reinstalling the host OS.
+
+So far I've tested two models, GPT-OSS-20B and Devstral-Small-2-24B, and I'm already hitting the VRAM limits. For now I'll stick to smaller models; there are plenty of compact ones that perform surprisingly well. (I later got both GPUs working together in llama.cpp, see [llama.cpp Multi-GPU: Run One LLM on NVIDIA + AMD GPUs](/posts/llama-cpp-nvidia-amd-multi-gpu/).)
+
+**Hardware:**
+
+- CPU: Xeon E5-2680 v4 (28 threads)
+- Memory: 72 GB DDR4 (bought when prices were low; now almost 3×)
+- GPU 1: RTX 5060 Ti (16 GB VRAM) for LLM workloads
+- GPU 2: AMD Radeon RX 6600 (8 GB VRAM) for media server hardware transcoding
+- Storage: 1 TB NVMe for VMs, plus 3 × 1 TB HDDs in RAIDZ1 as primary storage for LLM models
+- Motherboard: HUANANZHI X99 F8, a cheap Chinese board that's holding up well
+
+About the motherboard: I picked it up from Alibaba as a CPU + memory combo for around ₹22–23k, shipping included. It supports two GPUs at x8, up to 256 GB of RAM, has proper IOMMU groups, and honestly, it just works out of the box.
+
+---
+
+*The original post from January 2024 follows.*
+
 <img alt="1" src="/images/homelab-diagram.png" width="1280" height="720"/>
 
 ## Hardware
@@ -100,7 +134,7 @@ I have three Docker host virtual machines where I'm running Dozzle and the Dozzl
 I'm also using Grafana along with the Proxmox PVE exporter, InfluxDB, and Prometheus. Currently, I'm using the default Grafana dashboard, but I plan to customize it later. Additionally, I have the Elasticsearch, Fluentbit, and Kibana stack running on my K3s cluster. While it's a bit incomplete at the moment, I'm also running the Prometheus operator, node exporter, and other monitoring tools. At present, I have two Grafana instances—one running on a Docker host and another on K3s—but in the future, I plan to consolidate everything and use only one instance. This setup gives me comprehensive monitoring and logging across my infrastructure.
 
 
-## Future Plans
+## Future Plans {#future-plans}
 At the moment, I don't have any GPUs running in my homelab apart from my workstation PC, which means I can't run any AI/ML workloads. However, I'm planning to build a new machine with consumer-grade hardware, which will be my first GPU-enabled setup. This will allow me to experiment with GPU-related tasks and dive into AI/ML workloads. Alongside that, I'm also planning to upgrade my storage, moving from SAS drives to SSDs for faster performance. Additionally, I'll be upgrading my network infrastructure by getting a 10GbE switch with SFP, which will significantly increase my network bandwidth and improve overall performance for my homelab. This upgrade will be a huge step forward in optimizing both compute and storage resources.
 
 ## Conclusion

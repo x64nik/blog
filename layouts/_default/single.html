@@ -75,6 +75,39 @@
     color: #8b949e;
   }
 
+  /* Two images side by side, each with its own caption; stacks on narrow screens. */
+  .post-content .image-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 2rem 0;
+  }
+
+  .post-content .image-pair figure {
+    margin: 0;
+  }
+
+  .post-content .image-pair img {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    margin: 0;
+  }
+
+  .post-content .image-pair figcaption {
+    text-align: center;
+    font-size: 0.9em;
+    color: #8b949e;
+    margin-top: 0.5rem;
+  }
+
+  @media (max-width: 560px) {
+    .post-content .image-pair {
+      grid-template-columns: 1fr;
+    }
+  }
+
   /* Code blocks: a frame with a header bar (language + copy button). Built by the script at the bottom. */
   .code-block {
     margin: 20px 0 28px 0;
@@ -189,7 +222,7 @@
     font-size: 0.9em;
   }
 
-  /* Bar charts (drawn by /js/bar-chart.js). Slot colours validated on #0d1117. */
+  /* Bar charts (drawn by /js/bar-chart.js). Slot colours validated on #0d1117; the page is now #000, which only raises contrast. */
   .post-content .chart-figure {
     --slot-1: #338ced;
     --slot-2: #e76624;
@@ -199,7 +232,7 @@
     padding: 14px 16px 10px 16px;
     border: 1px solid #30363d;
     border-radius: 6px;
-    background-color: #0d1117;
+    background-color: #000000;
   }
 
   .post-content .chart-figure .chart-title {
